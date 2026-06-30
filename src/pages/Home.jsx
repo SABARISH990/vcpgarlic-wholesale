@@ -54,7 +54,7 @@ export default function Home() {
 
   {/* CALL BUTTON */}
   <a
-    href="tel:+919876543210"
+    href="tel:9342749278"
     className="px-10 py-5 text-lg bg-white text-emerald-900 font-bold hover:bg-green-50 rounded-2xl transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 flex items-center justify-center min-w-[180px]"
   >
     📞 Call Now
@@ -62,7 +62,7 @@ export default function Home() {
 
   {/* WHATSAPP BUTTON */}
   <a
-    href="https://wa.me/919876543210?text=Hi%20I%20need%20bulk%20garlic%20price%20details"
+    href="https://wa.me/9342749278?text=Hi%20I%20need%20bulk%20garlic%20price%20details"
     target="_blank"
     rel="noreferrer"
     className="px-10 py-5 text-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold rounded-2xl transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 flex items-center justify-center min-w-[180px]"
