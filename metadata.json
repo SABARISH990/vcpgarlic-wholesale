@@ -1,0 +1,6 @@
+{
+  "name": "Garlic Wholesale",
+  "description": "Premium wholesale garlic distributor and exporter. High-quality Fresh, Premium, and Organic Garlic in bulk quantities with global delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
